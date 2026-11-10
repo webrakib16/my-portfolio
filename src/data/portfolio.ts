@@ -23,7 +23,7 @@ export const profile = {
   phone: "+8801753354825",
   avatar: "/avatar.jpg",
   bannerImage: "/assets/Hero-cutout.png",
-  resumeUrl: "/assets/Rakib_Resume.pdf.pdf",
+  resumeUrl: "/assets/Rakib's Resume.pdf.pdf",
 };
 
 export const coreSkills = [

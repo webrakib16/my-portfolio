@@ -33,9 +33,9 @@ Single-page personal portfolio. Next.js 16 (App Router) + React 19 + Tailwind v4
 - `src/components/Reveal.tsx` is the scroll fade-in wrapper used by every section; it accepts `className` and `delay` (ms).
 - lucide-react no longer ships brand icons — GitHub/LinkedIn/Facebook SVGs are hand-rolled in `src/components/icons.tsx`.
 - Fonts (`src/app/layout.tsx`): Manrope is the default sans (`--font-manrope`); Playfair Display italic (`--font-playfair`) is only for the hero name. Keep navbar/body text Manrope.
-- Images in `public/assets/`: banner uses `profile.bannerImage` (`Hero-cutout.png`, a background-removed cutout of `Hero.png`), avatar uses `profile.avatar`. Keep the odd double extension of `Rakib_Resume.pdf.pdf` — `profile.resumeUrl` references it exactly.
+- Images in `public/assets/`: banner uses `profile.bannerImage` (`Hero-cutout.png`, a background-removed cutout of `Hero.png`), avatar uses `profile.avatar`. The resume is `Rakib's Resume.pdf.pdf` (double extension + spaces/apostrophe) — `profile.resumeUrl` references it exactly; keep them in sync.
 - `next dev` re-adds the `nextjs-agent-rules` block at the top of this file; leave it intact.
-- README.md is stale create-next-app boilerplate (e.g. claims Geist font) — don't trust it.
+- README.md documents the project (rewritten from the original stale create-next-app boilerplate).
 
 Linkedin Profile : https://www.linkedin.com/in/webrakib16/
 Github Profile : https://github.com/webrakib16
