@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, type FormEvent } from "react";
-import { ArrowUpRight, Mail, MapPin, Phone, Send } from "lucide-react";
+import { ArrowUpRight, Mail, Phone, Send } from "lucide-react";
 import { contact, profile, socials } from "@/data/portfolio";
 import Reveal from "@/components/Reveal";
 import { GithubIcon, LinkedinIcon } from "@/components/icons";
@@ -39,22 +39,6 @@ const infoCards = [
     Icon: GithubIcon,
     external: true,
     download: false,
-  },
-  {
-    label: "Location",
-    value: profile.location,
-    href: null,
-    Icon: MapPin,
-    external: false,
-    download: false,
-  },
-  {
-    label: "Resume",
-    value: "View professional profile",
-    href: profile.resumeUrl,
-    Icon: ArrowUpRight,
-    external: false,
-    download: true,
   },
 ];
 

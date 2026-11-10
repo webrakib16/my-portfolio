@@ -128,6 +128,8 @@ export const skills = [
 export const projects = [
   {
     title: "Unitevia",
+    image: "/Unitevia.jpg",
+    imagePosition: "object-top",
     subtitle: "Social Development & Community Events Platform",
     description:
       "A community-driven platform to create, discover, join, and manage social development events across multiple categories.",
@@ -149,6 +151,8 @@ export const projects = [
   },
   {
     title: "BazarDor",
+    image: "/BazarDor.jpg",
+    imagePosition: "object-top",
     subtitle: "Market Price Tracking Platform",
     description:
       "A market price tracking platform to explore, compare, and manage everyday products through category-based browsing, smart search, and secure authentication.",
@@ -167,6 +171,8 @@ export const projects = [
   },
   {
     title: "FitLog",
+    image: "/Fitlog.jpg",
+    imagePosition: "object-left-top",
     subtitle: "Workout Library & Planning App",
     description:
       "A workout planning platform to explore exercises, create personalized fitness plans, save favorites, and track daily progress through API integration.",
