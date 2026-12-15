@@ -4,6 +4,9 @@ import "./globals.css";
 import { profile } from "@/data/portfolio";
 import ResumeFab from "@/components/ResumeFab";
 import Footer from "@/components/Footer";
+import ScrollProgress from "@/components/ScrollProgress";
+import AmbientBackdrop from "@/components/AmbientBackdrop";
+import CommandPalette from "@/components/CommandPalette";
 
 const manrope = Manrope({
   variable: "--font-manrope",
@@ -33,8 +36,22 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${manrope.variable} ${playfair.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col">
+    <html
+      lang="en"
+      suppressHydrationWarning
+      className={`${manrope.variable} ${playfair.variable} dark h-full antialiased`}
+    >
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var t=localStorage.getItem('theme');if(t==='light'){document.documentElement.classList.remove('dark');}}catch(e){}})();`,
+          }}
+        />
+      </head>
+      <body className="relative min-h-full flex flex-col overflow-x-hidden">
+        <ScrollProgress />
+        <AmbientBackdrop />
+        <CommandPalette />
         {children}
         <Footer />
         <ResumeFab />
