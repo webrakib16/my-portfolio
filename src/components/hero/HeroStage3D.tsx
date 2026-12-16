@@ -59,10 +59,7 @@ const HeroStage3D = ({
       <div
         aria-hidden
         className="animate-orbit-spin absolute left-[45%] top-[302px] size-[322px] rounded-full border border-dashed border-[#a678f0]/30 [mask-image:linear-gradient(to_bottom,black_55%,transparent_85%)] sm:top-[349px] sm:size-[358px] lg:top-[405px] lg:size-[648px]"
-      >
-        <span className="absolute -top-1 left-1/2 size-2.5 -translate-x-1/2 rounded-full bg-[#e2d6ff] shadow-[0_0_16px_rgba(226,214,255,0.95)]" />
-        <span className="absolute right-4 top-1/4 size-2 rounded-full bg-[#8b6ce6] shadow-[0_0_12px_rgba(139,108,230,0.95)]" />
-      </div>
+      />
 
       {/* Neon ring behind the subject */}
       <div
@@ -110,7 +107,7 @@ const HeroStage3D = ({
             Stack
           </span>
           <span className="text-xs font-semibold text-foreground">
-            Next.js • Node.js
+            Next.js / Node.js
           </span>
         </div>
       </div>

@@ -1,8 +1,8 @@
 import { ArrowDown, ArrowRight, Code, FileText } from "lucide-react";
 import { coreSkills, profile } from "@/data/portfolio";
-import Reveal from "@/components/Reveal";
-import RoleTypewriter from "@/components/RoleTypewriter";
-import HeroStage3D from "@/components/HeroStage3D";
+import Reveal from "@/components/shared/Reveal";
+import RoleTypewriter from "@/components/hero/RoleTypewriter";
+import HeroStage3D from "@/components/hero/HeroStage3D";
 import {
   ExpressIcon,
   MongodbIcon,
@@ -10,7 +10,7 @@ import {
   NodejsIcon,
   ReactIcon,
   TypescriptIcon,
-} from "@/components/icons";
+} from "@/components/shared/icons";
 
 const skillIcons: Record<string, (props: React.SVGProps<SVGSVGElement>) => React.JSX.Element> = {
   nextjs: NextjsIcon,
@@ -27,13 +27,9 @@ const Banner = () => {
       id="home"
       className="relative flex min-h-screen items-center overflow-hidden pt-16 lg:items-start lg:pt-2"
     >
-      {/* Glow background */}
+      {/* Clean subtle ambient glow */}
       <div className="pointer-events-none absolute inset-0" aria-hidden>
-        <div className="animate-pulse-glow absolute -top-40 left-1/2 h-[500px] w-[700px] -translate-x-1/2 rounded-full bg-violet-600/15 blur-[140px]" />
-        <div className="absolute left-[10%] top-1/2 h-[460px] w-[460px] -translate-y-1/2 rounded-full bg-violet-600/20 blur-[130px]" />
-        <div className="absolute right-0 top-1/3 h-[300px] w-[300px] rounded-full bg-cyan-500/10 blur-[120px]" />
-        {/* subtle grid */}
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.03)_1px,transparent_1px)] bg-[size:64px_64px] [mask-image:radial-gradient(ellipse_at_center,black_1px,transparent_65%)]" />
+        <div className="absolute -top-40 left-1/2 h-[480px] w-[720px] -translate-x-1/2 rounded-full bg-violet-600/[0.08] blur-[150px]" />
       </div>
 
       <div className="relative mx-auto grid w-full max-w-7xl items-center gap-12 px-4 py-14 sm:px-6 lg:grid-cols-2 lg:items-start lg:gap-8 lg:px-8 lg:pt-[148px] lg:pb-14">
@@ -51,11 +47,7 @@ const Banner = () => {
         {/* Right — intro text */}
         <div className="order-1 lg:order-2">
           <Reveal variant="blur">
-            <p className="inline-flex items-center gap-2.5 rounded-full border border-[#8b6ce6]/45 bg-[#8b6ce6]/10 px-4 py-1.5 text-[11px] font-bold tracking-[0.18em] text-foreground uppercase shadow-[0_0_24px_rgba(139,108,230,0.2)] backdrop-blur-sm sm:text-xs">
-              <span className="relative flex size-2" aria-hidden>
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#b18cff] opacity-75" />
-                <span className="relative inline-flex size-2 rounded-full bg-[#a678f0] shadow-[0_0_10px_rgba(166,120,240,0.9)]" />
-              </span>
+            <p className="inline-flex items-center rounded-full border border-[#8b6ce6]/45 bg-[#8b6ce6]/10 px-4 py-1.5 text-[11px] font-bold tracking-[0.18em] text-foreground uppercase shadow-[0_0_24px_rgba(139,108,230,0.16)] backdrop-blur-sm sm:text-xs">
               Available for projects
             </p>
           </Reveal>
@@ -71,8 +63,7 @@ const Banner = () => {
           </Reveal>
 
           <Reveal delay={130}>
-            <div className="mt-4 flex min-h-[2.75rem] items-center gap-2.5 rounded-xl border border-border bg-card/70 px-3.5 py-2 text-xs font-semibold tracking-wide text-foreground backdrop-blur-sm sm:text-sm dark:border-white/10 dark:bg-white/[0.03]">
-              <span className="size-1.5 shrink-0 rounded-full bg-[#8b6ce6] shadow-[0_0_8px_rgba(139,108,230,0.85)] dark:bg-[#b18cff]" />
+            <div className="mt-4 flex min-h-[2.75rem] items-center rounded-xl border border-border bg-card/70 px-3.5 py-2 text-xs font-semibold tracking-wide text-foreground backdrop-blur-sm sm:text-sm dark:border-white/10 dark:bg-white/[0.03]">
               <RoleTypewriter roles={profile.typingRoles} className="font-semibold text-foreground" />
             </div>
           </Reveal>

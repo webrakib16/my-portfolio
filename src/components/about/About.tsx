@@ -1,8 +1,8 @@
 import Image from "next/image";
 import { Award, FolderGit2, Globe, Layers, MapPin, Sparkles } from "lucide-react";
 import { about, languages, profile, projects, skills } from "@/data/portfolio";
-import Reveal from "@/components/Reveal";
-import SpotlightCard from "@/components/SpotlightCard";
+import Reveal from "@/components/shared/Reveal";
+import SpotlightCard from "@/components/shared/SpotlightCard";
 
 const highlights = [
   {

@@ -1,10 +1,9 @@
-import Navbar from "@/components/Navbar";
-import Banner from "@/components/Banner";
-import Projects from "@/components/Projects";
-import TechStack from "@/components/TechStack";
-import Education from "@/components/Education";
-import Contact from "@/components/Contact";
-import SectionSidebar from "@/components/SectionSidebar";
+import { Navbar, SectionSidebar } from "@/components/layout";
+import { Banner } from "@/components/hero";
+import { Projects } from "@/components/projects";
+import { TechStack } from "@/components/skills";
+import { Education } from "@/components/education";
+import { Contact } from "@/components/contact";
 
 export default function Home() {
   return (

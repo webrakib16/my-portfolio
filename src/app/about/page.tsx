@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
-import Navbar from "@/components/Navbar";
-import AboutPageView from "@/components/AboutPageView";
+import { Navbar } from "@/components/layout";
+import { AboutPageView } from "@/components/about";
 import { profile } from "@/data/portfolio";
 
 export const metadata: Metadata = {

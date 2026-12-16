@@ -14,8 +14,8 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { education, languages } from "@/data/portfolio";
-import Reveal from "@/components/Reveal";
-import SpotlightCard from "@/components/SpotlightCard";
+import Reveal from "@/components/shared/Reveal";
+import SpotlightCard from "@/components/shared/SpotlightCard";
 import { cn } from "cn";
 
 const icons: Record<string, LucideIcon> = {
@@ -216,13 +216,7 @@ const Education = () => {
                           <span className="rounded-full border border-[#8b6ce6]/45 bg-[#8b6ce6]/15 px-3 py-0.5 text-[11px] font-bold tracking-[0.18em] text-[#d8c7ff] uppercase">
                             {activeEdu.year}
                           </span>
-                          <span className="inline-flex items-center gap-1.5 text-[11px] font-bold tracking-[0.2em] text-[#b18cff] uppercase">
-                            {activeEdu.tag === "Current" && (
-                              <span className="relative flex size-2" aria-hidden>
-                                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#b18cff] opacity-80" />
-                                <span className="relative inline-flex size-2 rounded-full bg-[#b18cff]" />
-                              </span>
-                            )}
+                          <span className="inline-flex items-center text-[11px] font-bold tracking-[0.2em] text-[#b18cff] uppercase">
                             {activeEdu.tag}
                           </span>
                         </div>
@@ -329,7 +323,7 @@ const Education = () => {
                                   <span className="text-xs font-extrabold text-foreground">
                                     {edu.year}
                                   </span>
-                                  <span className="text-white/20">•</span>
+                                  <span className="text-white/20">|</span>
                                   <span className="text-[11px] font-bold tracking-[0.2em] text-[#b18cff] uppercase">
                                     {edu.tag}
                                   </span>

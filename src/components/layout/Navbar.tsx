@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import { navLinks, profile } from "@/data/portfolio";
 import { cn } from "cn";
 import { Menu, Search, X } from "lucide-react";
-import ThemeToggle from "@/components/ThemeToggle";
+import ThemeToggle from "@/components/layout/ThemeToggle";
 
 const Navbar = () => {
   const pathname = usePathname();
@@ -114,12 +114,8 @@ const Navbar = () => {
         <div className="justify-self-start">
           <Link
             href="/"
-            className="group inline-flex items-center gap-2.5 text-lg font-extrabold tracking-[0.14em] text-foreground uppercase sm:text-xl"
+            className="group inline-flex items-center text-lg font-extrabold tracking-[0.14em] text-foreground uppercase sm:text-xl"
           >
-            <span className="relative flex size-2" aria-hidden>
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#b18cff] opacity-60" />
-              <span className="relative inline-flex size-2 rounded-full bg-[#8b6ce6] shadow-[0_0_10px_rgba(139,108,230,0.9)]" />
-            </span>
             <span className="transition-colors group-hover:text-[#8b6ce6] dark:group-hover:text-[#d8c7ff]">
               {profile.lastName}
             </span>
@@ -244,7 +240,6 @@ const Navbar = () => {
                     )}
                   >
                     <span>{link.label}</span>
-                    {active && <span className="size-1.5 rounded-full bg-[#8b6ce6]" />}
                   </Link>
                 </li>
               );

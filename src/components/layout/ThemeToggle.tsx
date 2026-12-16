@@ -1,6 +1,6 @@
 "use client";
 
-import { useSyncExternalStore } from "react";
+import { useEffect, useSyncExternalStore } from "react";
 import { Moon, Sun } from "lucide-react";
 import { cn } from "cn";
 
@@ -27,6 +27,17 @@ const getServerSnapshot = () => true;
  */
 const ThemeToggle = ({ className }: { className?: string }) => {
   const isDark = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
+
+  useEffect(() => {
+    try {
+      if (window.localStorage.getItem("theme") === "light") {
+        document.documentElement.classList.remove("dark");
+        window.dispatchEvent(new Event(THEME_EVENT));
+      }
+    } catch {
+      // ignore storage errors
+    }
+  }, []);
 
   const toggle = () => {
     const nextDark = !isDark;

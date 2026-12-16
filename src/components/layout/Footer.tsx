@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { ArrowUp, Mail } from "lucide-react";
 import { profile, socials } from "@/data/portfolio";
-import { FacebookIcon, GithubIcon, LinkedinIcon, WhatsappIcon } from "@/components/icons";
+import { FacebookIcon, GithubIcon, LinkedinIcon, WhatsappIcon } from "@/components/shared/icons";
 
 const socialLinks = [
   { label: "GitHub", href: socials.github, Icon: GithubIcon },
@@ -32,9 +32,8 @@ const Footer = () => {
           <div>
             <Link
               href="/"
-              className="inline-flex items-center gap-2 text-xl font-extrabold tracking-[0.12em] text-foreground uppercase transition-colors hover:text-[#8b6ce6] dark:hover:text-[#d8c7ff]"
+              className="inline-flex items-center text-xl font-extrabold tracking-[0.12em] text-foreground uppercase transition-colors hover:text-[#8b6ce6] dark:hover:text-[#d8c7ff]"
             >
-              <span className="size-2 rounded-full bg-[#b18cff] shadow-[0_0_10px_rgba(177,140,255,0.9)]" />
               {profile.lastName}
             </Link>
             <p className="pt-1.5 text-[11px] font-bold tracking-[0.25em] text-[#b18cff] uppercase">

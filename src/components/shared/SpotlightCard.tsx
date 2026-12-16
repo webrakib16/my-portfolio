@@ -23,7 +23,6 @@ const SpotlightCard = ({
   tilt = true,
   maxTilt = 7,
   variant = "default",
-  dotGrid = false,
 }: {
   children: ReactNode;
   className?: string;
@@ -75,14 +74,6 @@ const SpotlightCard = ({
         className
       )}
     >
-      {/* Optional micro blueprint dot-grid revealed by hover */}
-      {dotGrid && (
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-0 bg-[radial-gradient(rgba(20,19,26,0.08)_1px,transparent_1px)] [background-size:14px_14px] opacity-35 transition-opacity duration-300 group-hover:opacity-70 dark:bg-[radial-gradient(rgba(255,255,255,0.08)_1px,transparent_1px)]"
-        />
-      )}
-
       {/* Top specular highlight */}
       <div
         aria-hidden

@@ -2,11 +2,8 @@ import type { Metadata } from "next";
 import { Manrope, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import { profile } from "@/data/portfolio";
-import ResumeFab from "@/components/ResumeFab";
-import Footer from "@/components/Footer";
-import ScrollProgress from "@/components/ScrollProgress";
-import AmbientBackdrop from "@/components/AmbientBackdrop";
-import CommandPalette from "@/components/CommandPalette";
+import { CommandPalette, Footer, ResumeFab, ScrollProgress } from "@/components/layout";
+import { AmbientBackdrop } from "@/components/shared";
 
 const manrope = Manrope({
   variable: "--font-manrope",
@@ -41,13 +38,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
       className={`${manrope.variable} ${playfair.variable} dark h-full antialiased`}
     >
-      <head>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `(function(){try{var t=localStorage.getItem('theme');if(t==='light'){document.documentElement.classList.remove('dark');}}catch(e){}})();`,
-          }}
-        />
-      </head>
       <body className="relative min-h-full flex flex-col overflow-x-hidden">
         <ScrollProgress />
         <AmbientBackdrop />

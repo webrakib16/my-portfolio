@@ -16,8 +16,8 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { skills } from "@/data/portfolio";
-import Reveal from "@/components/Reveal";
-import SpotlightCard from "@/components/SpotlightCard";
+import Reveal from "@/components/shared/Reveal";
+import SpotlightCard from "@/components/shared/SpotlightCard";
 import { cn } from "cn";
 
 const icons: Record<string, LucideIcon> = {
@@ -97,9 +97,8 @@ const TechStack = () => {
               {[...techMarqueeTop, ...techMarqueeTop].map((item, idx) => (
                 <span
                   key={`top-${item}-${idx}`}
-                  className="inline-flex items-center gap-2 rounded-full border border-border bg-card/85 px-4 py-1.5 text-xs font-semibold whitespace-nowrap text-foreground/90 backdrop-blur-sm dark:border-white/15 dark:bg-[#121218]/90"
+                  className="inline-flex items-center rounded-full border border-border bg-card/85 px-4 py-1.5 text-xs font-semibold whitespace-nowrap text-foreground/90 backdrop-blur-sm dark:border-white/15 dark:bg-[#121218]/90"
                 >
-                  <span className="size-1.5 rounded-full bg-[#b18cff]" />
                   {item}
                 </span>
               ))}
@@ -108,9 +107,8 @@ const TechStack = () => {
               {[...techMarqueeBottom, ...techMarqueeBottom].map((item, idx) => (
                 <span
                   key={`bot-${item}-${idx}`}
-                  className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.04] px-4 py-1.5 text-xs font-semibold whitespace-nowrap text-muted-foreground backdrop-blur-sm"
+                  className="inline-flex items-center rounded-full border border-white/10 bg-white/[0.04] px-4 py-1.5 text-xs font-semibold whitespace-nowrap text-muted-foreground backdrop-blur-sm"
                 >
-                  <span className="size-1.5 rounded-full bg-[#8b6ce6]" />
                   {item}
                 </span>
               ))}

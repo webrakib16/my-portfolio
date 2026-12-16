@@ -17,7 +17,7 @@ import {
   X,
 } from "lucide-react";
 import { profile, projects, socials } from "@/data/portfolio";
-import { GithubIcon, LinkedinIcon, WhatsappIcon } from "@/components/icons";
+import { GithubIcon, LinkedinIcon, WhatsappIcon } from "@/components/shared/icons";
 
 type PaletteItem = {
   id: string;

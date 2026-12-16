@@ -16,8 +16,8 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { about, aboutSections, languages, profile } from "@/data/portfolio";
-import Reveal from "@/components/Reveal";
-import SpotlightCard from "@/components/SpotlightCard";
+import Reveal from "@/components/shared/Reveal";
+import SpotlightCard from "@/components/shared/SpotlightCard";
 
 const currentIcons: Record<string, LucideIcon> = {
   cap: GraduationCap,
@@ -144,8 +144,7 @@ const AboutPageView = () => {
                       />
                     </div>
                     <div className="min-w-0">
-                      <span className="inline-flex items-center gap-1.5 text-[10px] font-bold tracking-[0.24em] text-[#b18cff] uppercase">
-                        <span className="size-1.5 rounded-full bg-[#b18cff]" />
+                      <span className="inline-flex items-center text-[10px] font-bold tracking-[0.24em] text-[#b18cff] uppercase">
                         Currently
                       </span>
                       <p className="truncate pt-1 text-base font-extrabold text-foreground">
