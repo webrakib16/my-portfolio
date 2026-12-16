@@ -39,6 +39,7 @@ const buttonVariants = cva(
   }
 )
 
+// This is a wrapper around the base-ui button component that adds additional styling and variant support using class-variance-authority (cva). It defines different button variants (default, outline, secondary, ghost, destructive, link) and sizes (default, xs, sm, lg, icon, icon-xs, icon-sm, icon-lg). The Button component takes in props for className, variant, size, and any other props that the base-ui button accepts. It applies the appropriate classes based on the variant and size selected.
 function Button({
   className,
   variant = "default",
